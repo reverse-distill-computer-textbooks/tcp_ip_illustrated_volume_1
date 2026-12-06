@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="196" viewBox="0 0 640 196" role="img" aria-labelledby="title desc">
+<title id="title">One missing byte holds back cumulative acknowledgment</title>
+<desc id="desc">Bytes 0 through 2 and bytes 4 through 7 are present. The frontier stays at 3 until that byte arrives, then jumps to 8.</desc>
+<rect width="640" height="196" fill="#f5faff"/>
+<g font-family="system-ui,sans-serif" fill="#15344e" font-size="16">
+<text x="24" y="33">Observed offsets with a hole at 3</text>
+<text x="24" y="149">The frontier stays at 3 until the hole fills; then it moves to 8.</text>
+<text x="24" y="174" font-size="13">The frontier is the next missing byte, not the last byte observed.</text>
+</g>
+<g stroke="#205478" stroke-width="2" fill="#d4edff">
+<rect x="24" y="54" width="62" height="50" rx="6"/><rect x="94" y="54" width="62" height="50" rx="6"/>
+<rect x="164" y="54" width="62" height="50" rx="6"/><rect x="234" y="54" width="62" height="50" rx="6" fill="#fff2d6" stroke-dasharray="5 4"/>
+<rect x="304" y="54" width="62" height="50" rx="6"/><rect x="374" y="54" width="62" height="50" rx="6"/>
+<rect x="444" y="54" width="62" height="50" rx="6"/><rect x="514" y="54" width="62" height="50" rx="6"/>
+</g>
+<g font-family="system-ui,sans-serif" fill="#15344e" font-size="22" text-anchor="middle">
+<text x="55" y="86">0</text><text x="125" y="86">1</text><text x="195" y="86">2</text><text x="265" y="86">3</text>
+<text x="335" y="86">4</text><text x="405" y="86">5</text><text x="475" y="86">6</text><text x="545" y="86">7</text>
+</g>
+</svg>

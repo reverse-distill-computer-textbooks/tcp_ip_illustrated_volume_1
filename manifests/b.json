@@ -1,0 +1,42 @@
+[
+  {
+    "title": "11. UDP: User Datagram Protocol",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. Broadcasting and Multicasting",
+    "file": "chapters/ch-12.md"
+  },
+  {
+    "title": "13. IGMP: Internet Group Management Protocol",
+    "file": "chapters/ch-13.md"
+  },
+  {
+    "title": "14. DNS: The Domain Name System",
+    "file": "chapters/ch-14.md"
+  },
+  {
+    "title": "15. TFTP: Trivial File Transfer Protocol",
+    "file": "chapters/ch-15.md"
+  },
+  {
+    "title": "16. BOOTP: Bootstrap Protocol",
+    "file": "chapters/ch-16.md"
+  },
+  {
+    "title": "17. TCP: Transmission Control Protocol",
+    "file": "chapters/ch-17.md"
+  },
+  {
+    "title": "18. TCP Connection Establishment and Termination",
+    "file": "chapters/ch-18.md"
+  },
+  {
+    "title": "19. TCP Interactive Data Flow",
+    "file": "chapters/ch-19.md"
+  },
+  {
+    "title": "20. TCP Bulk Data Flow",
+    "file": "chapters/ch-20.md"
+  }
+]

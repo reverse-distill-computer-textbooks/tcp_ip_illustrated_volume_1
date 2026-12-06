@@ -1,0 +1,182 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/ch-01.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "2. Link Layer",
+    "file": "chapters/ch-02.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "3. IP: Internet Protocol",
+    "file": "chapters/ch-03.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "4. ARP: Address Resolution Protocol",
+    "file": "chapters/ch-04.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "5. RARP: Reverse Address Resolution Protocol",
+    "file": "chapters/ch-05.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "6. ICMP: Internet Control Message Protocol",
+    "file": "chapters/ch-06.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "7. Ping Program",
+    "file": "chapters/ch-07.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "8. Traceroute Program",
+    "file": "chapters/ch-08.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "9. IP Routing",
+    "file": "chapters/ch-09.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "10. Dynamic Routing Protocols",
+    "file": "chapters/ch-10.md",
+    "part": "1–10 · Links, IP, and routing"
+  },
+  {
+    "title": "11. UDP: User Datagram Protocol",
+    "file": "chapters/ch-11.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "12. Broadcasting and Multicasting",
+    "file": "chapters/ch-12.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "13. IGMP: Internet Group Management Protocol",
+    "file": "chapters/ch-13.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "14. DNS: The Domain Name System",
+    "file": "chapters/ch-14.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "15. TFTP: Trivial File Transfer Protocol",
+    "file": "chapters/ch-15.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "16. BOOTP: Bootstrap Protocol",
+    "file": "chapters/ch-16.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "17. TCP: Transmission Control Protocol",
+    "file": "chapters/ch-17.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "18. TCP Connection Establishment and Termination",
+    "file": "chapters/ch-18.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "19. TCP Interactive Data Flow",
+    "file": "chapters/ch-19.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "20. TCP Bulk Data Flow",
+    "file": "chapters/ch-20.md",
+    "part": "11–20 · UDP, name service, and TCP"
+  },
+  {
+    "title": "21. TCP Timeout and Retransmission",
+    "file": "chapters/ch-21.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "22. TCP Persist Timer",
+    "file": "chapters/ch-22.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "23. TCP Keepalive Timer",
+    "file": "chapters/ch-23.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "24. TCP Futures and Performance",
+    "file": "chapters/ch-24.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "25. SNMP: Simple Network Management Protocol",
+    "file": "chapters/ch-25.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "26. Telnet and Rlogin: Remote Login",
+    "file": "chapters/ch-26.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "27. FTP: File Transfer Protocol",
+    "file": "chapters/ch-27.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "28. SMTP: Simple Mail Transfer Protocol",
+    "file": "chapters/ch-28.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "29. NFS: Network File System",
+    "file": "chapters/ch-29.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "30. Other TCP/IP Applications",
+    "file": "chapters/ch-30.md",
+    "part": "21–30 · TCP behavior and applications"
+  },
+  {
+    "title": "Appendix A. The tcpdump Program",
+    "file": "chapters/app-a.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix B. Computer Clocks",
+    "file": "chapters/app-b.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix C. The sock Program",
+    "file": "chapters/app-c.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix D. Solutions to Selected Exercises",
+    "file": "chapters/app-d.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix E. Configurable Options",
+    "file": "chapters/app-e.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix F. Source Code Availability",
+    "file": "chapters/app-f.md",
+    "part": "Appendices"
+  }
+]
